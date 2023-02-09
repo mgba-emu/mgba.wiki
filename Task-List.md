@@ -85,6 +85,24 @@
 - More "enhancement" features
 - ???
 
+# Unscheduled
+
+## Platform support
+- [ ] Better per-platform support for audio APIs
+- [ ] Better per-platform support for game controller APIs
+- [ ] Generate PDBs on Windows
+
+## Etc
+- [ ] Savestate testing
+- [ ] Cheat database integration
+- [ ] An Android port would be nice but I'm not gonna do it alone (#1660)[https://mgba.io/i/1660]
+
+## Infrastructure
+- [ ] Get buildbot working for approved PRs
+- [ ] Move bugzilla to new server
+- [ ] Set up a wiki of some sort (not this one, maybe)
+- [ ] Automate updating the patron list
+
 # medusa
 
 ## medusa alpha 3
