@@ -146,6 +146,10 @@
 - [ ] Set up a wiki of some sort (not this one, maybe)
 - [ ] Automate updating the patron list
 
+## Website
+- [ ] Add pages for per-version scripting APIs
+- [ ] Automatically add dev version scripting API
+
 # medusa
 
 ## medusa alpha 3
