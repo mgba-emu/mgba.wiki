@@ -41,7 +41,6 @@
   - [ ] TAMA5 alarm support
   - [ ] MBC6 flash write support
 - GBA
-  - [ ] HLE MP2K ("XQ") audio fixing
   - [ ] e-Reader improvements
 - Qt
   - [ ] Forwarders
@@ -76,6 +75,8 @@
   - 64 MiB ROM hack support (either WS1 or banking?)
 - GB
   - Infrared (both GBC and HuC-1/3)
+- GBA
+  - [ ] HLE MP2K ("XQ") audio fixing
 - More peripherals
   - Power Antenna/Bug Sonar
   - Soul Doulz
