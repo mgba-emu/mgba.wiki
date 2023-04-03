@@ -16,10 +16,10 @@
     - [ ] Revise Qt UI for remapping
     - [ ] Revise mGUI UI for remapping
   - [ ] Canvas API
-    - [ ] SDL integration
-    - [ ] Qt integration
+    - [x] SDL integration
+    - [x] Qt integration
     - [ ] mGUI integration
-    - [ ] Custom borders [#1124](https://mgba/i/1124)
+    - [x] Custom borders [#1124](https://mgba/i/1124)
   - [ ] Game-specific configs
   - [ ] Modularize/plugin-ize larger features (e.g. scripting languages, video recording, etc)?
   - [ ] Library cleanup
