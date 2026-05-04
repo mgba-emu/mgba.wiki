@@ -5,8 +5,8 @@
 - Scripting
   - [x] `input` API
   - [x] `storage` API
-  - [ ] `canvas` API
-  - [ ] `emu` Debug API
+  - [x] `canvas` API
+  - [x] `emu` Debug API
   - [ ] Timer callbacks
   - [ ] Python frontend
 - Core
@@ -28,7 +28,7 @@
   - [ ] Add mGUI support
 - Debugger
   - [ ] Revamp API
-  - [ ] Code data logging
+  - [x] Code data logging
   - [ ] Enhanced frame viewer that lets you tweak more parameters (good beginner task)
   - [ ] Profiling
 - GB
@@ -45,15 +45,15 @@
 - Qt
   - [ ] Forwarders
     - [x] Base implementation
-    - [ ] Finish testing
+    - [x] Finish testing
     - [ ] Mark stable version as usable before tagging
   - [ ] Fix video sync issues
-  - [ ] Qt6 support
+  - [x] Qt6 support
   - [ ] Cheat code assembler/disassembler
 - mGUI
   - [ ] Auto-updater
 - mNP
-  - [ ] Revamp linking in the GBA core
+  - [x] Revamp linking in the GBA core
   - [ ] mNP surface API
   - [ ] Netplay/mNP network protocol
 - Other
